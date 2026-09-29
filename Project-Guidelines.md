@@ -38,11 +38,21 @@ Each issue should contain:
 - Status
 - Priority
 - Task Type
-- Assignee, if applicable
+- Module
+- Estimate hours
+- Target date
+- Assignee
 
 ## Workflow
 
-Backlog → Todo → In Progress → Review / Testing → Done
+Backlog → Ready → In Progress → Review → Blocked → Done
+
+- Backlog — planned work that has not been prepared yet.
+- Ready — task is clearly defined and ready to start.
+- In Progress — task is currently being worked on.
+- Review — completed work is being checked.
+- Blocked — task cannot continue because of a dependency or problem.
+- Done — task is completed and accepted.
 
 ## Priority levels
 
